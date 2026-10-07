@@ -1,36 +1,26 @@
 # alonsovndev
 
-Open source software engineering.
+**Open-source software engineering lab by [Alonso Villanueva](https://alonsovndev.com).**
 
-## What this organization is for
+Building developer tools, reference architectures, reusable engineering foundations, and open-source products focused on improving how software teams design, build, and deliver software.
 
-`alonsovndev` is the home for projects that document the work of becoming a
-better software engineer. The focus is on practical software,
-repeatable systems, and repos that teach through code.
+## Projects
 
-You can expect projects in areas like:
+| Project | What it is |
+| --- | --- |
+| [DevWorkWire](https://github.com/alonsovndev/dev-work-wire) | Developer workflow CLI: Markdown work items to validated, duplicate-free Jira backlogs, ready for AI agents |
+| [Open Projects Hub](https://github.com/alonsovndev/open-projects-hub) | AI-assisted requirements to BDD user stories, with human approval (FastAPI, React, PostgreSQL) |
+| [AI Engineer Setup](https://github.com/alonsovndev/ai-engineer-setup) | Portable AI-agent setup for Claude Code, Codex, opencode, and Copilot CLI |
+| [Template Docs](https://github.com/alonsovndev/template-docs) | Docusaurus documentation template with AI-guided authoring |
 
-- developer tooling and workflow improvements
-- reusable starters and reference implementations
-- small products and internal tools published as open source
+## Focus
 
-## Contribution philosophy
+Developer tooling · AI-assisted engineering · Software architecture · Backend and platform engineering · Reference implementations
 
-This organization is built around learning in public. Contributions are welcome
-when they make the projects clearer, more useful, easier to maintain, or more
-accessible to other engineers.
+## Contributing
 
-Good contributions usually look like:
+Bug reports with a minimal reproduction, focused pull requests, and documentation or test improvements are welcome. See the [contribution guide](https://github.com/alonsovndev/.github/blob/main/CONTRIBUTING.md).
 
-- bug reports with a minimal reproduction
-- focused pull requests tied to an issue or clear problem statement
-- documentation improvements that reduce setup or usage friction
-- tests, examples, and small quality improvements
+## Maintainer
 
-See the shared contribution guide for details.
-
-## Follow along
-
-If a repository is useful, open an issue, start a discussion where available,
-or contribute a focused pull request. If you are also learning in public, this
-organization should feel approachable rather than polished for its own sake.
+[Alonso Villanueva](https://alonsovndev.com), Senior Software Engineer & Team Lead · [@Alonsovn](https://github.com/Alonsovn) · [LinkedIn](https://linkedin.com/in/alonso-villanueva-naranjo-739341144)

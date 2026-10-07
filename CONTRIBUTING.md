@@ -2,9 +2,9 @@
 
 Thanks for contributing to projects in `alonsovndev`.
 
-The goal of this organization is to publish useful software and document the
-engineering process in public. Contributions are welcome, but they need to be
-clear, scoped, and maintainable.
+The goal of this organization is to publish useful, well-engineered open-source
+software. Contributions are welcome, but they need to be clear, scoped, and
+maintainable.
 
 ## Before you start
 
@@ -57,5 +57,5 @@ The easiest high-value contributions are usually:
 
 ## License for contributions
 
-Unless stated otherwise, contributions are made under the Apache License 2.0
+Unless stated otherwise, contributions are made under the MIT License
 used by the repository.
