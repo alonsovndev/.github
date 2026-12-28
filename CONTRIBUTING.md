@@ -27,6 +27,12 @@ maintainable.
 4. Add or update tests when the repository has a test suite.
 5. Update docs when setup, behavior, or public APIs change.
 
+## Git workflow
+
+Use `main` as the normal integration branch and create short-lived working branches from its current revision. Use a fork for external contributions or a named branch directly when you have write access. Keep each PR focused on one logical change, use a Conventional Commit title, and require passing checks and the repository's review requirements before squash merging. Start new work from fresh `main` after merge; repository-configured automatic head-branch cleanup is allowed, but do not delete branches that contain additional work. Do not push directly to `main` or bypass protections. Release and hotfix procedures remain repository-specific.
+
+For repositories with an established different branching or release model, follow their documented policy until the migration is reviewed. See the [engineering handbook Git standard](https://github.com/alonsovndev/engineering-handbook/blob/main/docs/git/README.md).
+
 ## Reporting bugs
 
 When reporting a bug, include:
